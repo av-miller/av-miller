@@ -17,5 +17,3 @@ My main project is **[QuCelerate AI Gateway](https://github.com/qucelerate/ai-ga
 If you are building AI applications, I would like to hear what makes provider integration, cost controls, or self-hosting difficult for you.
 
 [Ask a question or suggest an improvement](https://github.com/qucelerate/ai-gateway/issues) · [Contribute to the gateway](https://github.com/qucelerate/ai-gateway/blob/main/CONTRIBUTING.md)
-
-[Website](https://andrew-miller.net)
